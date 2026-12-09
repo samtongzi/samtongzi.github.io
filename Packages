@@ -102,7 +102,7 @@ SHA256: 6086dfd93cb82f548fefc8ff4b2324ee9fc250e579207ad49480f800a041ac8e
 
 Package: samtongzi.smzt
 Name: 神魔之塔
-Version: 2026.700-1
+Version: 2026.701-9
 Architecture: iphoneos-arm64
 Maintainer: 三木
 Section: Tweaks
@@ -110,11 +110,11 @@ Depends: firmware (>= 15.0), mobilesubstrate
 Description: 阿木辅助 for 神魔之塔 Rootless.Features:无敌 / 无限技能 / 秒杀 / 敌人回合不减 / 禁用敌人技能
 Conflicts: samtongzi.mutweak.towerofsaviors
 Replaces: samtongzi.mutweak.towerofsaviors
-Filename: ./smzt_2026.700-1_iphoneos-arm64.deb
-Size: 16884
-MD5sum: cdc72ff496a8b18834ae065d627cbae7
-SHA1: 2faf8fbeee1f9fc6b597d5129a7e1e69f1fa2b3c
-SHA256: 693aa2301121406ad68c215eca5a700568163e0a5113b7552bd83b2aa259d83a
+Filename: ./smzt_2026.701-9_iphoneos-arm64.deb
+Size: 16882
+MD5sum: 2d9f28f4b62ac7a6398cb019fc8eafe2
+SHA1: 4b1dab7a5627f4d6250544d68a26c75eb385e32d
+SHA256: e18116e29d07bd19b80491ea47a9e22bc8541744339d4278f869ac103e56416e
 
 Package: samtongzi.xcon
 Name: xCon
