@@ -132,3 +132,17 @@ MD5sum: 6acbbb98afd7e7dea6ce1fbf5b7560cf
 SHA1: 75991f2fd76a56ccf7803d95830ed20f38e41b29
 SHA256: 3be62813f5ecf45295e5eb2d10d7c93fdfa2cb2bd297cf63352d91b8859e5b09
 
+Package: samtongzi.yiren
+Name: 异人之下
+Version: 1.0.300-8
+Architecture: iphoneos-arm64
+Maintainer: 三木
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Description: 阿木辅助 for 异人之下 Rootless. 功能: 无敌 / 秒杀
+Filename: ./yiren_1.0.300-8_iphoneos-arm64.deb
+Size: 19702
+MD5sum: f6d40be0446d1e5b446f3ea07bc3ae02
+SHA1: f6614eec7d44e3066199727ab25fd7a3cf021cbf
+SHA256: 322c176952cb2d32008664c9f3642436e50a4240b813c370bdecdf84776a02a2
+
